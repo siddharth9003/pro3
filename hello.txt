@@ -1,1 +1,2 @@
 My first VS Code project 
+This line was added on a separate branch !
